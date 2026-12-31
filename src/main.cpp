@@ -1197,7 +1197,7 @@ namespace
 // One DLL for 1.5.97, 1.6.1170 and 1.7.104. The default data also declares the address library format of 1.7.99+.
 SKSE_PLUGIN_VERSION = []() noexcept {
 	SKSE::PluginVersionData data{};
-	data.PluginVersion(REL::Version{ 1, 0, 0, 0 });
+	data.PluginVersion(REL::Version{ 1, 0, 1, 0 });
 	data.PluginName("MCOExpanded");
 	data.AuthorName("Giowwz");
 	data.UsesAddressLibrary();
@@ -1225,7 +1225,7 @@ SKSE_PLUGIN_LOAD(const SKSE::LoadInterface* a_skse)
     spdlog::set_default_logger(Logging::FileLogger(false, {}, "global"));
     ConfigureLogger();
     if (!startup.str().empty()) spdlog::info("Startup settings:\n{}", startup.str());
-	spdlog::info("MCOExpanded 1.0.0 loading on Skyrim {}.", REL::Module::get().version().string());
+	spdlog::info("MCOExpanded 1.0.1 loading on Skyrim {}.", REL::Module::get().version().string());
 	spdlog::debug("Jump-development: synchronous parent handoff with runtime clone verification; no deferred attacks.");
 
 	auto* messaging = SKSE::GetMessagingInterface();

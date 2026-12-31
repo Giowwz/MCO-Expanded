@@ -1,6 +1,6 @@
 # MCO Expanded
 
-Source code of `MCOExpanded.dll` 1.0.0, the SKSE plugin of MCO Expanded, for Skyrim 1.5.97, 1.6.1170 and 1.7.104. One DLL serves all three.
+Source code of `MCOExpanded.dll` 1.0.1, the SKSE plugin of MCO Expanded, for Skyrim 1.5.97, 1.6.1170 and 1.7.104. One DLL serves all three.
 MCO Expanded adds new attacks, smoother controls and fixes to Attack - MCO. Download the mod on Nexus Mods: it also needs behavior and
 animation files, which are not here because they are based on the work of other authors.
 
